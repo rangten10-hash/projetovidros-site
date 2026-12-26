@@ -20,6 +20,7 @@ export type Database = {
           key: string
           value: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           key: string
@@ -43,6 +44,7 @@ export type Database = {
           severity: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           alert_type: string
           created_at?: string
@@ -80,6 +82,7 @@ export type Database = {
           snapshot_date: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           clicks?: number
           coverage_state?: string | null
@@ -118,6 +121,7 @@ export type Database = {
           label: string
           url: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
