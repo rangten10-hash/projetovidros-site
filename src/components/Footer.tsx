@@ -16,7 +16,7 @@ const Footer = () => {
               <h3 className="text-primary-foreground font-display text-xl font-semibold">Projeto Vidros</h3>
             </div>
             <p className="text-primary-foreground/50 text-sm leading-relaxed">
-              Desde 1991, pioneiros em segurança para vidros. Tecnologia antiestilhaço e vidros laminados de alta resistência.
+              O responsável pela Projeto Vidros tem experiência no ramo de vidros desde 1991. Projetos sob medida para sua casa e seu comércio.
             </p>
           </div>
 
@@ -49,6 +49,9 @@ const Footer = () => {
                 { label: "Box de Vidro Zona Sul", path: "/box-de-vidro-zona-sul" },
                 { label: "Box de Vidro Zona Oeste", path: "/box-de-vidro-zona-oeste" },
                 { label: "Box de Vidro Zona Leste", path: "/box-de-vidro-zona-leste" },
+                { label: "Vidraçaria Zona Oeste", path: "/vidracaria-zona-oeste" },
+                { label: "Vidraçaria Zona Leste", path: "/vidracaria-zona-leste" },
+                { label: "Vidraçaria Zona Sul", path: "/vidracaria-zona-sul" },
                 { label: "Envidraçamento de Sacadas Zona Norte", path: "/envidracamento-de-sacadas-zona-norte-sp" },
                 { label: "Envidraçamento de Sacadas Zona Sul", path: "/envidracamento-de-sacadas-zona-sul-sp" },
                 { label: "Envidraçamento de Sacadas Zona Leste", path: "/envidracamento-de-sacadas-zona-leste-sp" },
@@ -113,9 +116,6 @@ const Footer = () => {
           </div>
           <p className="text-primary-foreground/30 text-xs">
             © {new Date().getFullYear()} Projeto Vidros. Todos os direitos reservados.
-          </p>
-          <p className="text-primary-foreground/30 text-xs pr-16">
-            Desenvolvido por <a href="https://dizai.app.br" target="_blank" rel="noopener noreferrer" className="text-copper/60 hover:text-copper transition-colors">DIZAI</a>
           </p>
         </div>
       </div>

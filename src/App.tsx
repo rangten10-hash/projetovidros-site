@@ -11,6 +11,7 @@ const BoxBanheiroZonaNorte = lazy(() => import("./pages/BoxBanheiroZonaNorte"));
 const BoxVidroZonaSul = lazy(() => import("./pages/BoxVidroZonaSul"));
 const BoxVidroZonaOeste = lazy(() => import("./pages/BoxVidroZonaOeste"));
 const BoxVidroZonaLeste = lazy(() => import("./pages/BoxVidroZonaLeste"));
+const VidracariaZona = lazy(() => import("./pages/VidracariaZona"));
 const BoxFlex = lazy(() => import("./pages/BoxFlex"));
 const BoxPisoTetoKitReto = lazy(() => import("./pages/BoxPisoTetoKitReto"));
 const BoxTradicionalKitReto = lazy(() => import("./pages/BoxTradicionalKitReto"));
@@ -62,11 +63,14 @@ const App = () => (
       <Routes>
         <Route path="/" element={<Index />} />
         <Route path="/box-de-banheiro" element={<BoxBanheiro />} />
-        <Route path="/box-para-banheiro-zona-norte" element={<BoxBanheiroZonaNorte />} />
-        <Route path="/box-de-vidro-zona-norte" element={<Navigate to="/box-para-banheiro-zona-norte" replace />} />
+        <Route path="/box-para-banheiro-zona-norte" element={<Navigate to="/box-de-vidro-zona-norte" replace />} />
+        <Route path="/box-de-vidro-zona-norte" element={<BoxBanheiroZonaNorte />} />
         <Route path="/box-de-vidro-zona-sul" element={<BoxVidroZonaSul />} />
         <Route path="/box-de-vidro-zona-oeste" element={<BoxVidroZonaOeste />} />
         <Route path="/box-de-vidro-zona-leste" element={<BoxVidroZonaLeste />} />
+        <Route path="/vidracaria-zona-oeste" element={<VidracariaZona zone="oeste" />} />
+        <Route path="/vidracaria-zona-leste" element={<VidracariaZona zone="leste" />} />
+        <Route path="/vidracaria-zona-sul" element={<VidracariaZona zone="sul" />} />
         {BAIRRO_ALIAS_SLUGS.map((slug) => (
           <Route key={slug} path={`/box-de-banheiro-${slug}`} element={<ServicosBairro />} />
         ))}

@@ -1,23 +1,4 @@
-- [x] Trocar a capa do post de preços de sacada pela imagem enviada, sem cortes no artigo nem no card do blog.
-- [x] Conferir a capa e os links no preview.
-- [x] Tornar o bloco de Rangel padrão em todos os posts e alinhar o schema Article.
-- [x] Solicitar publicação do post e do template atualizado.
-
-- [x] Atualizar /espelhos-led com duas categorias, quatro fotos retas enviadas e espaço para fotos orgânicas futuras.
-- [x] Verificar galerias e WhatsApp no celular e desktop.
-- [x] Adicionar as nove fotos orgânicas enviadas e conferir galeria no celular e desktop.
-- [x] Criar páginas de Espelhos LED por bairro com galerias, orçamento local e SEO pré-renderizado.
-- [x] Conferir links, imagens e orçamento no celular e computador.
-- [x] Reorganizar /espelhos com galeria no topo, filtros e destaque orgânico usando as fotos enviadas.
-- [x] Conferir filtros, ampliação, orçamento e links de bairros em celular e computador.
-- [x] Retirar o termo proibido das páginas LED e adicionar quatro fotos retas e duas fotos de espelhos.
-- [x] Conferir as novas fotos, filtros e ampliação.
-- [x] Adicionar três fotos de espelhos e uma orgânica com LED conforme classificação confirmada; conferir carregamento e ampliação.
-- [x] Destacar marcas premium, proteção Tekbond e colagem neutra nas duas páginas principais de espelhos.
-- [x] Adicionar comparação de diferenciais e conferir a apresentação nas duas páginas.
-- [x] Criar artigo sobre proteção de borda Tekbond com capa 4, fotos internas 2 e 3, vídeo do fabricante e revisor padrão.
-- [x] Conferir artigo, imagens, vídeo, links e metadados na prévia.
-- [x] Destacar Porta Max System Pivotante como primeiro card de Portas com fotos e vídeo enviados.
-- [x] Criar página dedicada com comparação, orçamento, links por bairro e SEO.
-- [x] Conferir navegação, vídeos, fotos e orçamento na prévia.
-- [x] Adicionar os banners enviados da Max System como primeiro slide, preservando os demais e conferindo o clique para o produto.
+- [x] Fortalecer as quatro páginas de box por zona, mantendo as URLs solicitadas e as regras comerciais.
+- [x] Criar três páginas de vidraçaria por zona, com links para serviços e artigos existentes sem alterá-los.
+- [x] Atualizar links do rodapé, sitemap e metadados pré-renderizados das sete páginas.
+- [x] Conferir conteúdo, links, SEO e apresentação no celular e desktop; manter somente na prévia, sem publicar.

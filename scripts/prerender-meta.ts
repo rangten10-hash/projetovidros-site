@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { resolve, dirname } from "path";
 import { ledBairroTitle, pickLedBairroDescricao } from "../src/lib/espelhoLedBairroContent";
 import { MAX_SYSTEM, maxSystemSchemas } from "../src/lib/maxSystem";
+import { REGIONAL_PAGES } from "../src/lib/regionalPages";
 
 const BASE_URL = "https://www.projetovidros.com.br";
 const DIST = resolve("dist");
@@ -140,6 +141,7 @@ interface RouteMeta {
 
 const STATIC_ROUTES: RouteMeta[] = [
   { path: MAX_SYSTEM.path, title: MAX_SYSTEM.title, description: MAX_SYSTEM.description, image: MAX_SYSTEM.images[0].src, jsonLd: maxSystemSchemas },
+  ...REGIONAL_PAGES.map(page => ({ path: page.path, title: page.title, description: page.description, jsonLd: page.jsonLd })),
   {
     path: "/",
     title: "Vidraçaria na Zona Norte e Imirim | Projeto Vidros SP",
@@ -152,18 +154,6 @@ const STATIC_ROUTES: RouteMeta[] = [
     title: "Box de Banheiro na Zona Norte SP: Preços e Modelos | Projeto Vidros",
     description:
       "Procurando box para banheiro na Zona Norte? Modelos de abrir, correr, elegantes e temperados com instalação rápida no Imirim e região. Solicite seu orçamento!",
-  },
-  {
-    path: "/box-para-banheiro-zona-norte",
-    title: "Box para Banheiro na Zona Norte SP | Projeto Vidros",
-    description:
-      "Box para banheiro na Zona Norte de SP com vidro temperado e película anti-estilhaço. Atendemos Santana, Tucuruvi, Imirim, Vila Guilherme e toda a ZN. Orçamento pelo WhatsApp!",
-  },
-  {
-    path: "/box-de-vidro-zona-sul",
-    title: "Box de Vidro para Banheiro na Zona Sul SP | Projeto Vidros",
-    description:
-      "Fabricação e instalação de box de banheiro na Zona Sul de SP. Vidro temperado sob medida, medição rápida e garantia.",
   },
   {
     path: "/envidracamento-de-sacadas-zona-norte-sp",
@@ -188,18 +178,6 @@ const STATIC_ROUTES: RouteMeta[] = [
     title: "Envidraçamento de Sacadas Zona Oeste SP | Projeto Vidros",
     description:
       "Envidraçamento de sacadas na Zona Oeste de SP e Alphaville: cortina de vidro retrátil sob medida com medição grátis.",
-  },
-  {
-    path: "/box-de-vidro-zona-oeste",
-    title: "Box de Vidro para Banheiro na Zona Oeste SP | Projeto Vidros",
-    description:
-      "Box de vidro para banheiro na Zona Oeste de SP. Modelos elegantes, roldanas aparentes, articulados e sob medida.",
-  },
-  {
-    path: "/box-de-vidro-zona-leste",
-    title: "Box de Vidro para Banheiro na Zona Leste SP | Projeto Vidros",
-    description:
-      "Preço direto de fábrica e instalação rápida de box de vidro na Zona Leste SP. Vidro temperado 8mm certificado.",
   },
 
 

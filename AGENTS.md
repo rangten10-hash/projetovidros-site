@@ -6,3 +6,4 @@
 - Render mirror material, protection and comparison content in the shared `MirrorQualitySection` on both main mirror pages so catalog claims remain consistent.
 - Keep Max System product specifications, media and structured metadata in a shared module used by its catalog feature, dedicated page and prerender script, so visitors and crawlers see consistent information.
 - Render the Max System carousel artwork in a dedicated responsive picture component so desktop and mobile use the appropriate image without duplicating image requests.
+- Keep regional box and glazing landing copy, commercial rules and SEO in `regionalPages.ts`, consumed by their shared page and prerendering, so metadata and visitor content stay consistent without changing blog records.
