@@ -390,7 +390,7 @@ function blogMeta(p: { slug: string; title: string; metaDescription: string; met
     description: p.metaDescription,
     ogType: "article",
     image: p.slug === "box-de-banheiro-zona-norte"
-      ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/blog-box-zona-norte/capa.webp.asset.json"), "utf8")).url}`
+      ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/blog-box-zona-norte/capa-nova.png.asset.json"), "utf8")).url}`
       : p.slug === "quanto-custa-envidracamento-sacada-sao-paulo-2026"
       ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/sacada-cover-2026.webp.asset.json"), "utf8")).url}`
       : p.slug === "espelhos-protecao-borda-tekbond-guardian-cebrace"

@@ -98,7 +98,7 @@ import espelhoLedLavabo from "@/assets/blog-espelho-led/lavabo.webp.asset.json";
 import espelhoLedJanela from "@/assets/blog-espelho-led/janela.webp.asset.json";
 import espelhoLedLavabo2 from "@/assets/blog-espelho-led/led-lavabo.webp.asset.json";
 import espelhoLedOrganicoJantar from "@/assets/blog-espelho-led/organico-jantar.webp.asset.json";
-import boxZonaNorteCapa from "@/assets/blog-box-zona-norte/capa.webp.asset.json";
+import boxZonaNorteCapa from "@/assets/blog-box-zona-norte/capa-nova.png.asset.json";
 import boxZonaNortePreto from "@/assets/blog-box-zona-norte/perfil-preto.png.asset.json";
 
 export interface BlogPost {
