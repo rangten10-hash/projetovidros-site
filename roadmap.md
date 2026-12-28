@@ -1,3 +1,3 @@
 - [x] Criar o artigo Box de Banheiro na Zona Norte com capa inteira, foto interna e autor padrão.
 - [x] Conferir a película como adicional, metadados, sitemap, WhatsApp e apresentação no celular e desktop.
-- [ ] Publicar o site com todas as alterações pendentes, conforme autorização de 28/12/2026.
+- [x] Solicitar publicação do site com todas as alterações pendentes, conforme autorização de 28/12/2026 (publicação agendada; conclusão ainda não confirmada).
