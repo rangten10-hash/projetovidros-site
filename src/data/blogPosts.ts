@@ -98,6 +98,8 @@ import espelhoLedLavabo from "@/assets/blog-espelho-led/lavabo.webp.asset.json";
 import espelhoLedJanela from "@/assets/blog-espelho-led/janela.webp.asset.json";
 import espelhoLedLavabo2 from "@/assets/blog-espelho-led/led-lavabo.webp.asset.json";
 import espelhoLedOrganicoJantar from "@/assets/blog-espelho-led/organico-jantar.webp.asset.json";
+import boxZonaNorteCapa from "@/assets/blog-box-zona-norte/capa.webp.asset.json";
+import boxZonaNortePreto from "@/assets/blog-box-zona-norte/perfil-preto.png.asset.json";
 
 export interface BlogPost {
   slug: string;
@@ -115,6 +117,8 @@ export interface BlogPost {
     href: string;
   };
   metaDescription: string;
+  /** Título de busca específico, quando diferente do H1 */
+  metaTitle?: string;
   /** Perguntas frequentes marcadas como FAQPage (JSON-LD) */
   faq?: { question: string; answer: string }[];
   /** Título exibido acima do bloco de FAQ */
@@ -138,6 +142,29 @@ const WHATSAPP_URL =
   "https://wa.me/5511915485945?text=Olá,%20vi%20o%20site%20e%20gostaria%20de%20um%20orçamento%20para%20box%20de%20segurança.";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "box-de-banheiro-zona-norte",
+    title: "Box de Banheiro na Zona Norte: Como Escolher Sem Errar",
+    metaTitle: "Box de Banheiro na Zona Norte de SP | Projeto Vidros",
+    excerpt: "Veja o que olhar no vão, na abertura e no vidro antes de escolher seu box de banheiro na Zona Norte de São Paulo.",
+    image: `https://secure-shine-studio.lovable.app${boxZonaNorteCapa.url}`,
+    imageAlt: "Box de banheiro na Zona Norte de São Paulo — Projeto Vidros",
+    date: "2026-12-28",
+    author: "Rangel Furlaneto",
+    metaDescription: "Box de banheiro na Zona Norte de São Paulo, com Película Box + Seguro como adicional à parte, instalação própria e prazo a partir de 10 dias úteis.",
+    content: [
+      { type: "paragraph", text: "Trocar a cortina por box muda o banheiro: para de molhar o piso, o banho fica mais quente e o ambiente ganha cara de novo. Mas box mal escolhido vira dor de cabeça: folha que trava, vazamento no canto e vidro que balança. Trabalho com vidros desde 1991 e te mostro o que olhar antes de fechar." },
+      { type: "heading", text: "O que olhar antes de fechar" },
+      { type: "paragraph", text: "Primeiro, o vão. Banheiro de apartamento quase nunca está no esquadro, por isso a medição no local, com o revestimento pronto, é o que garante o encaixe. Segundo, a abertura: banheiro pequeno pede folha que não roube espaço, como o modelo de 3 folhas ou o articulado; banheiro com espaço livre aceita o de correr tradicional ou o de abrir. Terceiro, o vidro: temperado de 8 mm resolve quase todos os boxes, inclusive até o teto." },
+      { type: "heading", text: "Película Box + Seguro" },
+      { type: "paragraph", text: "Na Projeto Vidros, a Película Box + Seguro é um adicional vendido à parte e pode ser adicionada ao projeto. A película de segurança aplicada no vidro ajuda a manter os fragmentos juntos se houver quebra. É uma camada extra de proteção pra família, principalmente com criança e idoso em casa, sem mudar a aparência do box." },
+      { type: "image", src: `https://secure-shine-studio.lovable.app${boxZonaNortePreto.url}`, alt: "Box de banheiro com perfil preto na Zona Norte de São Paulo", caption: "Box com perfil preto e vidro temperado — instalação Projeto Vidros." },
+      { type: "heading", text: "Prazo e instalação" },
+      { type: "paragraph", text: "O prazo é a partir de 10 dias úteis, conforme o modelo e a medição. A instalação é própria, com vedação, regulagem das folhas e teste de vazamento na entrega. Atendemos toda a Zona Norte — Imirim, Santana, Tucuruvi, Vila Maria, Freguesia do Ó e região — e também a capital e Grande SP." },
+      { type: "paragraph", text: "Quer orçamento sem compromisso? Chama no WhatsApp (11) 91548-5945, manda foto e medida aproximada do vão que eu já te passo a indicação do modelo certo." },
+    ],
+    cta: { label: "Solicitar orçamento de box no WhatsApp", href: WHATSAPP_URL },
+  },
   {
     slug: "espelho-led-sob-medida-sao-paulo-guia",
     title: "Espelho LED Sob Medida em São Paulo: O Guia Definitivo de Luxo, Decoração e Iluminação Técnica para o Seu Ambiente",

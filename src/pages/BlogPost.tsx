@@ -62,7 +62,7 @@ const BlogPost = () => {
       : undefined;
 
   useSeo({
-    title: post ? `${cleanTitle} | Projeto Vidros` : "Blog | Projeto Vidros",
+    title: post ? post.metaTitle ?? `${cleanTitle} | Projeto Vidros` : "Blog | Projeto Vidros",
     description: post?.metaDescription ?? "",
     path: post ? `/blog/${post.slug}` : "/blog",
     image: post ? (post.image.startsWith("http") ? post.image : `${SITE_URL}${post.image}`) : undefined,
@@ -122,7 +122,7 @@ const BlogPost = () => {
                   alt={post.imageAlt}
                   fetchPriority="high"
                   decoding="async"
-                  className="w-full h-auto object-cover"
+                  className={`w-full h-auto ${post.slug === "box-de-banheiro-zona-norte" ? "object-contain" : "object-cover"}`}
                 />
               </div>
               {post.autoLink && (

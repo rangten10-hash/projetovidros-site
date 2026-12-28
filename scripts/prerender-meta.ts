@@ -109,10 +109,10 @@ const BAIRROS: { slug: string; nome: string }[] = [
 // ============================================================
 // Blog posts (parse simples do TS-source)
 // ============================================================
-function getBlogPosts(): { slug: string; title: string; metaDescription: string }[] {
+function getBlogPosts(): { slug: string; title: string; metaDescription: string; metaTitle?: string }[] {
   const src = readFileSync(resolve("src/data/blogPosts.ts"), "utf8");
   // Cada post começa com "slug: "..." e termina com "}," — pegamos blocos por slug.
-  const posts: { slug: string; title: string; metaDescription: string }[] = [];
+  const posts: { slug: string; title: string; metaDescription: string; metaTitle?: string }[] = [];
   const blockRe = /\{\s*slug:\s*"([^"]+)",[\s\S]*?metaDescription:\s*\n?\s*"([^"]+)"/g;
   let m: RegExpExecArray | null;
   while ((m = blockRe.exec(src)) !== null) {
@@ -122,7 +122,8 @@ function getBlogPosts(): { slug: string; title: string; metaDescription: string 
     const local = src.slice(m.index, m.index + 4000);
     const tm = local.match(/title:\s*"([^"]+)"/);
     const title = tm ? tm[1] : slug;
-    posts.push({ slug, title, metaDescription });
+    const metaTitle = m[0].match(/metaTitle:\s*"([^"]+)"/)?.[1];
+    posts.push({ slug, title, metaDescription, metaTitle });
   }
   return posts;
 }
@@ -381,14 +382,16 @@ function bairroMeta(
   };
 }
 
-function blogMeta(p: { slug: string; title: string; metaDescription: string }): RouteMeta {
+function blogMeta(p: { slug: string; title: string; metaDescription: string; metaTitle?: string }): RouteMeta {
   const cleanTitle = p.title.replace(/[^\p{L}\p{N}\s:–\-+]/gu, "").trim();
   return {
     path: `/blog/${p.slug}`,
-    title: `${cleanTitle} | Projeto Vidros`,
+    title: p.metaTitle ?? `${cleanTitle} | Projeto Vidros`,
     description: p.metaDescription,
     ogType: "article",
-    image: p.slug === "quanto-custa-envidracamento-sacada-sao-paulo-2026"
+    image: p.slug === "box-de-banheiro-zona-norte"
+      ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/blog-box-zona-norte/capa.webp.asset.json"), "utf8")).url}`
+      : p.slug === "quanto-custa-envidracamento-sacada-sao-paulo-2026"
       ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/sacada-cover-2026.webp.asset.json"), "utf8")).url}`
       : p.slug === "espelhos-protecao-borda-tekbond-guardian-cebrace"
         ? `https://secure-shine-studio.lovable.app${JSON.parse(readFileSync(resolve("src/assets/blog-protetor-borda/capa.webp.asset.json"), "utf8")).url}`

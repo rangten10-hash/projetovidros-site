@@ -1,4 +1,3 @@
-- [x] Fortalecer as quatro páginas de box por zona, mantendo as URLs solicitadas e as regras comerciais.
-- [x] Criar três páginas de vidraçaria por zona, com links para serviços e artigos existentes sem alterá-los.
-- [x] Atualizar links do rodapé, sitemap e metadados pré-renderizados das sete páginas.
-- [x] Conferir conteúdo, links, SEO e apresentação no celular e desktop; manter somente na prévia, sem publicar.
+- [x] Criar o artigo Box de Banheiro na Zona Norte com capa inteira, foto interna e autor padrão.
+- [x] Conferir a película como adicional, metadados, sitemap, WhatsApp e apresentação no celular e desktop.
+- [ ] Publicar o site com todas as alterações pendentes, conforme autorização de 28/12/2026.
