@@ -17,7 +17,7 @@ const Index = () => {
   useSeo({
     title: "Vidraçaria na Zona Norte e Imirim | Projeto Vidros SP",
     description:
-      "Vidraçaria no Imirim e Zona Norte de SP. Especialista em box de banheiro, espelhos sob medida e envidraçamento. Medição rápida e orçamento direto pelo WhatsApp!",
+      "Vidraçaria na Zona Norte de São Paulo: box de banheiro, espelhos e portas de vidro com instalação própria. Orçamento pelo WhatsApp (11) 91548-5945. Prazo a partir de 10 dias úteis.",
     path: "/",
   });
 

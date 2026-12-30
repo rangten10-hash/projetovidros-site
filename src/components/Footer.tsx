@@ -84,7 +84,12 @@ const Footer = () => {
               </a>
               <div className="flex items-start gap-3 text-primary-foreground/50 text-sm">
                 <MapPin className="w-4 h-4 text-copper mt-0.5" />
-                Imirim, Zona Norte – São Paulo, SP – CEP 02470-000
+                Rua Professora Romilde Nogueira de Sá, 350, Imirim, São Paulo/SP, 02470-000
+              </div>
+              <div className="text-primary-foreground/50 text-sm leading-relaxed">
+                <p>Segunda a sexta: 08h–18h</p>
+                <p>Sábado: 09h–13h</p>
+                <p>Domingo: fechado</p>
               </div>
             </div>
           </div>
@@ -108,7 +113,7 @@ const Footer = () => {
             <a href="https://www.youtube.com/@ProjetoVidrosVidra%C3%A7aria" target="_blank" rel="noopener noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full border border-copper/20 text-primary-foreground/60 transition-colors hover:border-copper hover:text-copper" aria-label="YouTube">
               <Youtube className="h-6 w-6" />
             </a>
-            <a href="https://www.tiktok.com/@projeto.vidros?_r=1&_t=ZS-95oOpJcsi9d" target="_blank" rel="noopener noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full border border-copper/20 text-primary-foreground/60 transition-colors hover:border-copper hover:text-copper" aria-label="TikTok">
+            <a href="https://www.tiktok.com/@projeto.vidros" target="_blank" rel="noopener noreferrer" className="flex h-11 w-11 items-center justify-center rounded-full border border-copper/20 text-primary-foreground/60 transition-colors hover:border-copper hover:text-copper" aria-label="TikTok">
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
               </svg>

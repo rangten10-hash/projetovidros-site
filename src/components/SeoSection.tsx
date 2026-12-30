@@ -109,6 +109,9 @@ const SeoSection = () => {
               ))}
             </div>
           </div>
+          <p className="mt-8 text-center text-sm text-muted-foreground">
+            <strong className="text-foreground">Horário de funcionamento:</strong> segunda a sexta, 08h–18h; sábado, 09h–13h; domingo, fechado.
+          </p>
         </div>
       </div>
 

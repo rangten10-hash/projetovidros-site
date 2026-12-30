@@ -9,7 +9,7 @@ const features = [
   },
   {
     icon: Award,
-    title: "Tradição de 35 anos",
+    title: "Experiência do responsável desde 1991",
     description: "Milhares de lares atendidos com o rigor técnico de quem entende de vidro de verdade.",
   },
   {
@@ -39,7 +39,7 @@ const SafetySection = () => {
             </h2>
             <div className="space-y-4 text-primary-foreground/70 leading-relaxed">
               <p>
-                <strong className="text-copper-light">Pioneirismo e Proteção desde 1991.</strong> Quando abrimos nossas portas em 1991, o mercado de vidros era focado apenas na estética. Nós decidimos ir além: fomos pioneiros ao colocar a segurança da sua família como o fundamento de cada projeto.
+                <strong className="text-copper-light">O responsável pela Projeto Vidros tem experiência no ramo de vidros desde 1991.</strong> Essa experiência orienta cada projeto, com a segurança da sua família como fundamento.
               </p>
               <p>
                 Não entregamos apenas um box de banheiro; entregamos a tranquilidade de saber que, no momento mais relaxante do seu dia, você está protegido pelas melhores tecnologias do mundo.
@@ -52,7 +52,7 @@ const SafetySection = () => {
             <div className="flex justify-center mb-12">
               <img
                 src={logo}
-                alt="Projeto Vidros - Desde 1991"
+                alt="Projeto Vidros - experiência do responsável no ramo de vidros desde 1991"
                 width={288}
                 height={288}
                 loading="lazy"
