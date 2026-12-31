@@ -49,6 +49,7 @@ const Footer = () => {
                 { label: "Box de Vidro Zona Sul", path: "/box-de-vidro-zona-sul" },
                 { label: "Box de Vidro Zona Oeste", path: "/box-de-vidro-zona-oeste" },
                 { label: "Box de Vidro Zona Leste", path: "/box-de-vidro-zona-leste" },
+                { label: "Vidraçaria Zona Norte", path: "/" },
                 { label: "Vidraçaria Zona Oeste", path: "/vidracaria-zona-oeste" },
                 { label: "Vidraçaria Zona Leste", path: "/vidracaria-zona-leste" },
                 { label: "Vidraçaria Zona Sul", path: "/vidracaria-zona-sul" },

@@ -68,6 +68,7 @@ const App = () => (
         <Route path="/box-de-vidro-zona-sul" element={<BoxVidroZonaSul />} />
         <Route path="/box-de-vidro-zona-oeste" element={<BoxVidroZonaOeste />} />
         <Route path="/box-de-vidro-zona-leste" element={<BoxVidroZonaLeste />} />
+        <Route path="/vidracaria-zona-norte" element={<Navigate to="/" replace />} />
         <Route path="/vidracaria-zona-oeste" element={<VidracariaZona zone="oeste" />} />
         <Route path="/vidracaria-zona-leste" element={<VidracariaZona zone="leste" />} />
         <Route path="/vidracaria-zona-sul" element={<VidracariaZona zone="sul" />} />
