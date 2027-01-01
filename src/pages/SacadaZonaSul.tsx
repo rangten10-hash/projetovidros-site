@@ -17,14 +17,14 @@ const data: ZonaPageData = {
   path: "/envidracamento-de-sacadas-zona-sul-sp",
   title: "Envidraçamento de Sacadas Zona Sul SP | Projeto Vidros",
   description:
-    "Envidraçamento de sacadas na Zona Sul de SP: cortina de vidro retrátil sob medida para varandas gourmet, com medição grátis.",
+    "Envidraçamento de sacadas na Zona Sul de SP: cortina de vidro retrátil sob medida para varandas gourmet, com medição gratuita no local somente após a aprovação do orçamento.",
   h1: "Envidraçamento de Sacadas na Zona Sul de São Paulo",
   subtitulo:
     "Fechamento de varandas com vidro retrátil sob medida para apartamentos de alto padrão na Zona Sul.",
   intro:
-    "A Projeto Vidros executa envidraçamento de sacadas na Zona Sul de São Paulo desde 1991. Atendemos Moema, Vila Mariana, Campo Belo, Brooklin, Morumbi, Itaim Bibi, Santo Amaro e Jabaquara com cortinas de vidro retráteis, sistemas articulados e acabamento premium para varandas gourmet.",
+    "A Projeto Vidros executa envidraçamento de sacadas na Zona Sul de São Paulo. O responsável pela Projeto Vidros tem experiência no ramo de vidros desde 1991. Atendemos Moema, Vila Mariana, Campo Belo, Brooklin, Morumbi, Itaim Bibi, Santo Amaro e Jabaquara com cortinas de vidro retráteis, sistemas articulados e acabamento premium para varandas gourmet.",
   closing:
-    "Cada projeto é dimensionado após medição a laser gratuita, com documentação técnica para aprovação no condomínio e instalação limpa, sem obra. Atendemos toda a Zona Sul e regiões vizinhas da capital.",
+    "O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente. Cada projeto é dimensionado após a medição no local, gratuita somente após a aprovação do orçamento, com documentação técnica para aprovação no condomínio e instalação limpa, sem obra. Atendemos toda a Zona Sul e regiões vizinhas da capital.",
   eyebrow: "Sacadas de Vidro Zona Sul SP",
   parentLabel: "Envidraçamento de Sacada",
   parentPath: "/envidracamento-de-sacada",
@@ -45,7 +45,7 @@ const data: ZonaPageData = {
   faq: [
     {
       q: "Quanto custa envidraçar uma sacada na Zona Sul de SP?",
-      a: "O valor depende do vão, do sistema (retrátil ou articulado) e da espessura do vidro. Fazemos medição gratuita e enviamos o orçamento fechado, sem surpresas.",
+      a: "O valor depende do vão, do sistema (retrátil ou articulado) e da espessura do vidro. O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente. A medição no local é gratuita somente após a aprovação do orçamento.",
     },
     {
       q: "Vocês atendem apartamentos de alto padrão em Moema e Itaim Bibi?",

@@ -9,11 +9,11 @@ export const SACADA_DIFERENCIAIS = [
     desc: "Sistemas retráteis e articulados em vidro temperado certificado, com perfis de alumínio anodizado e vedação reforçada.",
   },
   {
-    title: "Medição a laser sem custo",
-    desc: "Visita técnica gratuita para medir a sacada com precisão milimétrica e apresentar o projeto antes da fabricação.",
+    title: "Medição após a aprovação",
+    desc: "Depois que você aprova o orçamento, fazemos a medição gratuita no local para fechar as medidas exatas antes da fabricação.",
   },
   {
-    title: "Fabricação própria desde 1991",
+    title: "Fabricação própria",
     desc: "Produção interna com corte CNC: preço direto de fábrica, prazos reais e peças sob medida para cada varanda.",
   },
   {

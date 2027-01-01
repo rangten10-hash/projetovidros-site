@@ -17,14 +17,14 @@ const data: ZonaPageData = {
   path: "/envidracamento-de-sacadas-zona-oeste-sp",
   title: "Envidraçamento de Sacadas Zona Oeste SP | Projeto Vidros",
   description:
-    "Envidraçamento de sacadas na Zona Oeste de SP e Alphaville: cortina de vidro retrátil sob medida com medição grátis.",
+    "Envidraçamento de sacadas na Zona Oeste de SP e Alphaville: cortina de vidro retrátil sob medida com medição gratuita no local somente após a aprovação do orçamento.",
   h1: "Envidraçamento de Sacadas na Zona Oeste de São Paulo",
   subtitulo:
     "Fechamento de varandas com cortina de vidro retrátil sob medida na Zona Oeste e Alphaville.",
   intro:
     "A Projeto Vidros é referência em envidraçamento de sacadas na Zona Oeste de São Paulo. Atendemos Pinheiros, Perdizes, Lapa, Vila Madalena, Alto de Pinheiros, Pompéia, Butantã, Vila Leopoldina e Barra Funda, além de Alphaville, Barueri, Osasco e Cotia, com sistemas retráteis em vidro temperado e acabamento de alto padrão.",
   closing:
-    "Fazemos medição a laser gratuita, fornecemos memorial técnico para aprovação em condomínio e instalamos com equipe própria, sem obra. Atendemos toda a Zona Oeste e o entorno da Grande São Paulo.",
+    "O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente. A medição no local é gratuita somente após a aprovação do orçamento. Fornecemos memorial técnico para aprovação em condomínio e instalamos com equipe própria, sem obra. Atendemos toda a Zona Oeste e o entorno da Grande São Paulo.",
   eyebrow: "Sacadas de Vidro Zona Oeste SP",
   parentLabel: "Envidraçamento de Sacada",
   parentPath: "/envidracamento-de-sacada",
@@ -53,7 +53,7 @@ const data: ZonaPageData = {
     },
     {
       q: "A medição tem custo?",
-      a: "Não. A medição a laser é gratuita e sem compromisso em toda a Zona Oeste e região de Alphaville.",
+      a: "A medição no local é gratuita somente após a aprovação do orçamento em toda a Zona Oeste e região de Alphaville. O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente.",
     },
     {
       q: "Vocês dão garantia?",

@@ -17,14 +17,14 @@ const data: ZonaPageData = {
   path: "/envidracamento-de-sacadas-zona-leste-sp",
   title: "Envidraçamento de Sacadas Zona Leste SP | Projeto Vidros",
   description:
-    "Envidraçamento de sacadas na Zona Leste de SP: fechamento de varanda com vidro retrátil sob medida, medição grátis e garantia.",
+    "Envidraçamento de sacadas na Zona Leste de SP: fechamento de varanda com vidro retrátil sob medida, medição gratuita no local somente após a aprovação do orçamento e garantia.",
   h1: "Envidraçamento de Sacadas na Zona Leste de São Paulo",
   subtitulo:
     "Cortina de vidro retrátil e fechamento de varandas sob medida para apartamentos da Zona Leste.",
   intro:
-    "A Projeto Vidros faz envidraçamento de sacadas na Zona Leste de São Paulo com fabricação própria desde 1991. Atendemos Tatuapé, Mooca, Anália Franco, Vila Formosa, Penha, Belém, Vila Prudente, Vila Carrão e Ipiranga com sistemas retráteis em vidro temperado, perfis de alumínio e vedação reforçada contra chuva e ruído.",
+    "A Projeto Vidros faz envidraçamento de sacadas na Zona Leste de São Paulo com fabricação própria. O responsável pela Projeto Vidros tem experiência no ramo de vidros desde 1991. Atendemos Tatuapé, Mooca, Anália Franco, Vila Formosa, Penha, Belém, Vila Prudente, Vila Carrão e Ipiranga com sistemas retráteis em vidro temperado, perfis de alumínio e vedação reforçada contra chuva e ruído.",
   closing:
-    "Trabalhamos com medição a laser gratuita, projeto pronto para aprovação em condomínio e instalação rápida, sem quebra-quebra. Atendemos toda a Zona Leste da capital e a Grande São Paulo.",
+    "O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente. A medição no local é gratuita somente após a aprovação do orçamento. Trabalhamos com projeto pronto para aprovação em condomínio e instalação rápida, sem quebra-quebra. Atendemos toda a Zona Leste da capital e a Grande São Paulo.",
   eyebrow: "Sacadas de Vidro Zona Leste SP",
   parentLabel: "Envidraçamento de Sacada",
   parentPath: "/envidracamento-de-sacada",
@@ -45,7 +45,7 @@ const data: ZonaPageData = {
   faq: [
     {
       q: "Vocês instalam envidraçamento de sacada no Tatuapé e na Mooca?",
-      a: "Sim. Tatuapé, Mooca, Anália Franco e Vila Formosa estão entre as regiões que mais atendemos na Zona Leste, com medição gratuita.",
+      a: "Sim. Tatuapé, Mooca, Anália Franco e Vila Formosa estão entre as regiões que mais atendemos na Zona Leste, com medição gratuita no local somente após a aprovação do orçamento. O orçamento inicial é feito pelo WhatsApp, com fotos e medidas aproximadas enviadas pelo cliente.",
     },
     {
       q: "Qual o prazo do serviço na Zona Leste?",

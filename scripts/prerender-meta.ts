@@ -160,25 +160,25 @@ const STATIC_ROUTES: RouteMeta[] = [
     path: "/envidracamento-de-sacadas-zona-norte-sp",
     title: "Envidraçamento de Sacadas Zona Norte SP | Projeto Vidros",
     description:
-      "Envidraçamento de sacadas na Zona Norte de SP: cortina de vidro retrátil sob medida, medição grátis e instalação garantida.",
+      "Envidraçamento de sacadas na Zona Norte de SP: cortina de vidro retrátil sob medida, medição gratuita no local somente após a aprovação do orçamento e instalação garantida.",
   },
   {
     path: "/envidracamento-de-sacadas-zona-sul-sp",
     title: "Envidraçamento de Sacadas Zona Sul SP | Projeto Vidros",
     description:
-      "Envidraçamento de sacadas na Zona Sul de SP: cortina de vidro retrátil sob medida para varandas gourmet, com medição grátis.",
+      "Envidraçamento de sacadas na Zona Sul de SP: cortina de vidro retrátil sob medida para varandas gourmet, com medição gratuita no local somente após a aprovação do orçamento.",
   },
   {
     path: "/envidracamento-de-sacadas-zona-leste-sp",
     title: "Envidraçamento de Sacadas Zona Leste SP | Projeto Vidros",
     description:
-      "Envidraçamento de sacadas na Zona Leste de SP: fechamento de varanda com vidro retrátil sob medida, medição grátis e garantia.",
+      "Envidraçamento de sacadas na Zona Leste de SP: fechamento de varanda com vidro retrátil sob medida, medição gratuita no local somente após a aprovação do orçamento e garantia.",
   },
   {
     path: "/envidracamento-de-sacadas-zona-oeste-sp",
     title: "Envidraçamento de Sacadas Zona Oeste SP | Projeto Vidros",
     description:
-      "Envidraçamento de sacadas na Zona Oeste de SP e Alphaville: cortina de vidro retrátil sob medida com medição grátis.",
+      "Envidraçamento de sacadas na Zona Oeste de SP e Alphaville: cortina de vidro retrátil sob medida com medição gratuita no local somente após a aprovação do orçamento.",
   },
 
 
