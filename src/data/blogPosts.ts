@@ -4216,7 +4216,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Além disso, todas as nossas instalações de box contam com a exclusiva tecnologia da Película de Segurança Box+Seguro. Essa camada invisível impede que o vidro estilhace ou caia no chão em caso de uma quebra por impacto extremo, mantendo os fragmentos colados e protegendo a integridade física de crianças, idosos e animais de estimação.",
+        text: "A Película Box + Seguro é um adicional vendido à parte, opcional, que entra no orçamento somente se o cliente pedir. Essa camada invisível impede que o vidro estilhace ou caia no chão em caso de uma quebra por impacto extremo, mantendo os fragmentos colados e protegendo a integridade física de crianças, idosos e animais de estimação.",
       },
       {
         type: "paragraph",
@@ -4240,6 +4240,7 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Se o seu imóvel na Zona Sul merece o que há de melhor em engenharia de vidros e design de interiores, não hesite em contar com a qualidade e o acabamento da Projeto Vidros. Fale agora com um Especialista no WhatsApp, envie a sua ideia ou projeto e receba uma consultoria técnica gratuita com o seu orçamento personalizado e exclusivo para o seu endereço.",
       },
+      { type: "internalLink", href: "/vidracaria-zona-sul", label: "vidraçaria na Zona Sul" },
     ],
     cta: {
       label: "Falar com Especialista no WhatsApp",
@@ -4354,7 +4355,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Para trazer total tranquilidade para a sua casa, todas as nossas instalações de box incluem a tecnologia da Película de Segurança Box+Seguro. Essa película invisível de alta aderência impede que o vidro estilhace ou espalhe fragmentos cortantes pelo chão caso ocorra uma quebra por impacto extremo. É a proteção definitiva para resguardar a integridade de crianças, idosos e animais de estimação.",
+        text: "A Película Box + Seguro é um adicional vendido à parte, opcional, que entra no orçamento somente se o cliente pedir. Essa película invisível de alta aderência impede que o vidro estilhace ou espalhe fragmentos cortantes pelo chão caso ocorra uma quebra por impacto extremo. É a proteção definitiva para resguardar a integridade de crianças, idosos e animais de estimação.",
       },
       {
         type: "paragraph",
@@ -4381,6 +4382,7 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Se você quer transformar o seu ambiente com a sofisticação, precisão milimétrica e a segurança que o seu imóvel na Zona Leste merece, a Projeto Vidros é a sua escolha certa. Clique no botão do WhatsApp agora mesmo, tire suas dúvidas de design, envie seu projeto ou medidas e receba uma consultoria técnica gratuita com o seu orçamento personalizado sob medida!",
       },
+      { type: "internalLink", href: "/vidracaria-zona-leste", label: "vidraçaria na Zona Leste" },
     ],
     cta: {
       label: "Falar com Especialista na Zona Leste via WhatsApp",
@@ -4495,7 +4497,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Além disso, todas as nossas instalações de box recebem a aplicação da nossa exclusiva Película de Segurança Box+Seguro. Essa película invisível de alta aderência impede que o vidro estilhace ou se espalhe pelo chão em caso de uma quebra por impacto extremo. Todos os fragmentos ficam presos à estrutura da película, garantindo a proteção física necessária para lares com crianças, pets ou idosos.",
+        text: "A Película Box + Seguro é um adicional vendido à parte, opcional, que entra no orçamento somente se o cliente pedir. Essa película invisível de alta aderência impede que o vidro estilhace ou se espalhe pelo chão em caso de uma quebra por impacto extremo. Todos os fragmentos ficam presos à estrutura da película, garantindo a proteção física necessária para lares com crianças, pets ou idosos.",
       },
       {
         type: "paragraph",
@@ -4522,6 +4524,7 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Se o seu imóvel na Zona Oeste exige precisão cirúrgica, materiais certificados de primeira linha e um atendimento focado na sua satisfação, conte com a experiência técnica da Projeto Vidros. Clique no botão do WhatsApp agora mesmo, tire suas dúvidas de design, envie sua ideia ou projeto e receba uma consultoria gratuita com o seu orçamento personalizado sob medida!",
       },
+      { type: "internalLink", href: "/vidracaria-zona-oeste", label: "vidraçaria na Zona Oeste" },
     ],
     cta: {
       label: "Falar com Especialista na Zona Oeste via WhatsApp",
@@ -4636,7 +4639,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "paragraph",
-        text: "Além disso, para garantir proteção total dentro do seu lar, todas as nossas instalações de box recebem a aplicação da nossa exclusiva Película de Segurança Box+Seguro. Essa película invisível de alta aderência impede que o vidro estilhace ou se espalhe pelo chão em caso de uma quebra por impacto extremo. Todos os fragmentos ficam presos à estrutura da película, garantindo a proteção física necessária para lares com crianças, idosos ou animais de estimação.",
+        text: "A Película Box + Seguro é um adicional vendido à parte, opcional, que entra no orçamento somente se o cliente pedir. Essa película invisível de alta aderência impede que o vidro estilhace ou se espalhe pelo chão em caso de uma quebra por impacto extremo. Todos os fragmentos ficam presos à estrutura da película, garantindo a proteção física necessária para lares com crianças, idosos ou animais de estimação.",
       },
       {
         type: "paragraph",
@@ -4663,6 +4666,7 @@ export const blogPosts: BlogPost[] = [
         type: "paragraph",
         text: "Se você mora ou trabalha na Zona Norte e não abre mão de um acabamento refinado, materiais com procedência certificada e uma equipe atenciosa que cuida de cada detalhe da sua obra, o seu lugar é aqui. Clique no botão do WhatsApp agora mesmo, tire suas dúvidas de design, envie sua ideia ou projeto e receba uma consultoria gratuita com o seu orçamento personalizado sob medida!",
       },
+      { type: "internalLink", href: "/", label: "vidraçaria na Zona Norte" },
     ],
     cta: {
       label: "Falar com Especialista na Zona Norte via WhatsApp",
