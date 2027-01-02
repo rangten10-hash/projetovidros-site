@@ -101,6 +101,10 @@ import espelhoLedOrganicoJantar from "@/assets/blog-espelho-led/organico-jantar.
 import boxZonaNorteCapa from "@/assets/blog-box-zona-norte/capa-nova.png.asset.json";
 import boxZonaNortePreto from "@/assets/blog-box-zona-norte/perfil-preto.png.asset.json";
 
+import portaCozinhaCapa from "@/assets/blog-porta-cozinha-lavanderia/capa.jpeg.asset.json";
+import portaCozinhaFoto from "@/assets/blog-porta-cozinha-lavanderia/cozinha.jpeg.asset.json";
+import portaTresFolhasFoto from "@/assets/blog-porta-cozinha-lavanderia/tres-folhas.png.asset.json";
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -142,6 +146,35 @@ const WHATSAPP_URL =
   "https://wa.me/5511915485945?text=Olá,%20vi%20o%20site%20e%20gostaria%20de%20um%20orçamento%20para%20box%20de%20segurança.";
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "porta-de-vidro-cozinha-lavanderia",
+    title: "Porta de Vidro para Cozinha e Lavanderia: Ganhe Passagem sem Perder Luz",
+    excerpt: "Modelos de 2 e 3 folhas, pivotante e articulada para separar cozinha e lavanderia sem perder luz.",
+    image: `https://secure-shine-studio.lovable.app${portaCozinhaCapa.url}`,
+    imageAlt: "Porta de vidro para cozinha e lavanderia — Projeto Vidros",
+    date: "2027-01-02",
+    author: "Rangel Furlaneto",
+    metaDescription: "Porta de vidro para cozinha, lavanderia e divisória em São Paulo: modelos de 2 e 3 folhas, pivotante e articulada, com instalação própria na Zona Norte e toda a capital. Orçamento pelo WhatsApp.",
+    content: [
+      { type: "paragraph", text: "Cozinha e lavanderia costumam ser os ambientes mais apertados do apartamento — e é justamente neles que a porta de madeira mais atrapalha: ocupa espaço para abrir, escurece o ambiente e, com o tempo, sofre com a umidade. A porta de vidro temperado resolve os três problemas de uma vez: deixa a luz passar, não incha com vapor e pode correr ou dobrar em vez de girar." },
+      { type: "image", src: `https://secure-shine-studio.lovable.app${portaCozinhaFoto.url}`, alt: "Porta de vidro na cozinha separando os ambientes e preservando a luz", caption: "Porta de vidro na cozinha para separar os ambientes sem perder luz." },
+      { type: "heading", text: "Qual modelo combina com o seu vão" },
+      { type: "list", items: [{"strong": "Porta de 3 folhas:", "text": "as folhas correm e se recolhem umas atrás das outras, liberando a maior passagem possível. É o modelo indicado quando precisa passar máquina de lavar, geladeira ou móveis sem desmontar nada."}, {"strong": "Porta de 2 folhas:", "text": "uma fixa e uma de correr. A opção mais econômica para vãos comuns, com abertura de metade do vão."}, {"strong": "Porta pivotante:", "text": "substitui a porta de madeira no mesmo vão, abrindo para um dos lados. Indicada para vãos de até cerca de 1,00 m onde há espaço livre para a folha girar."}, {"strong": "Porta articulada:", "text": "as folhas dobram sobre si mesmas, ideal para vãos estreitos onde nem correr nem girar funciona bem."}] },
+      { type: "image", src: `https://secure-shine-studio.lovable.app${portaTresFolhasFoto.url}`, alt: "Porta de vidro de três folhas com passagem para área externa", caption: "Porta de vidro de três folhas para ampliar a passagem." },
+      { type: "internalLink", href: "/portas-de-vidro", label: "Veja os modelos de portas de vidro" },
+      { type: "heading", text: "O que a porta de vidro separa — e o que não separa" },
+      { type: "paragraph", text: "A porta de vidro separa o ambiente visualmente e segura boa parte do vapor e dos respingos, mas não é vedação total de cheiro e gordura de fritura. Quem cozinha muito e quer conter o cheiro deve saber disso antes: ela ajuda, mas não substitui um bom exaustor." },
+      { type: "heading", text: "Vidro e ferragens" },
+      { type: "paragraph", text: "Usamos vidro temperado de 8 mm na maioria das portas residenciais; vãos grandes de largura ou altura podem pedir 10 mm para a folha abrir e fechar com rigidez. Kit e perfis são próprios para cada espessura, e a indicação final é confirmada na visita de medição, após a aprovação do orçamento." },
+      { type: "heading", text: "Segurança extra, se quiser" },
+      { type: "paragraph", text: "Para quem quer uma camada a mais de proteção, oferecemos a Película Box + Seguro como adicional à parte: a película segura os fragmentos se o vidro um dia quebrar. É opcional e entra no orçamento só se você pedir." },
+      { type: "internalLink", href: "/box-de-banheiro", label: "Conheça também os modelos de box de banheiro" },
+      { type: "heading", text: "Como pedir o orçamento" },
+      { type: "paragraph", text: "Manda uma foto do vão e as medidas aproximadas (largura x altura) no WhatsApp (11) 91548-5945 que retornamos com a orientação do modelo e o valor. A medição gratuita no local é feita após a aprovação do orçamento. Prazo a partir de 10 dias úteis após a aprovação, com instalação própria na Zona Norte, em toda a capital e Grande SP." }
+    ],
+    faq: [{"question": "A porta de vidro segura o cheiro da cozinha?", "answer": "Ajuda a conter vapor e respingos, mas não é vedação total de cheiro e gordura."}, {"question": "Consigo passar a máquina de lavar depois?", "answer": "Com a porta de 3 folhas, a passagem fica bem maior e, na maioria dos vãos, a máquina passa sem desmontar."}, {"question": "A medição é gratuita?", "answer": "Sim, após a aprovação do orçamento inicial pelo WhatsApp."}, {"question": "Qual o prazo de instalação?", "answer": "A partir de 10 dias úteis após a aprovação e da medição."}],
+    cta: { label: "Solicitar orçamento pelo WhatsApp", href: WHATSAPP_URL },
+  },
   {
     slug: "box-de-banheiro-zona-norte",
     title: "Box de Banheiro na Zona Norte: Como Escolher Sem Errar",

@@ -1,3 +1,3 @@
-- [x] Corrigir endereço, horários e redes sociais no rodapé, na home e no schema.
-- [x] Atualizar a descrição da home e a referência à experiência do responsável desde 1991.
-- [x] Conferir as correções na prévia, sem publicar.
+- [x] Criar o artigo de porta de vidro para cozinha e lavanderia com o conteúdo e FAQ enviados.
+- [x] Usar a foto 1 como capa e as fotos 2 e 3 internas, sem modificar os arquivos.
+- [x] Conferir artigo, card, autor, links e imagens no computador e celular, sem publicar.

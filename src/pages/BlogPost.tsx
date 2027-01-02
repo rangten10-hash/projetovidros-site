@@ -122,7 +122,7 @@ const BlogPost = () => {
                   alt={post.imageAlt}
                   fetchPriority="high"
                   decoding="async"
-                  className={`w-full h-auto ${post.slug === "box-de-banheiro-zona-norte" ? "object-contain" : "object-cover"}`}
+                  className={`w-full h-auto ${["porta-de-vidro-cozinha-lavanderia", "box-de-banheiro-zona-norte"].includes(post.slug) ? "object-contain" : "object-cover"}`}
                 />
               </div>
               {post.autoLink && (
